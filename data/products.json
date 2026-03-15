@@ -1,0 +1,38 @@
+[
+  {
+    "id": "smart-lock-pro",
+    "slug": "smart-lock-pro",
+    "name": "Smart Lock Pro",
+    "tagline": "Secure access, seamless control.",
+    "description": "Keyless entry with fingerprint, PIN, and app control. Built for Singapore homes with durable weather resistance.",
+    "price": 299,
+    "currency": "SGD",
+    "image": "/smart_lock.png",
+    "specs": ["Fingerprint + PIN", "App control", "IP65 rated", "2-year warranty"],
+    "category": "Security"
+  },
+  {
+    "id": "hub-central",
+    "slug": "hub-central",
+    "name": "Hub Central",
+    "tagline": "One hub for your entire home.",
+    "description": "Connect lights, climate, and security in one place. Compatible with major smart home protocols.",
+    "price": 149,
+    "currency": "SGD",
+    "image": "https://placehold.co/800x600/f5f5f7/1d1d1f?text=Hub+Central",
+    "specs": ["Wi-Fi + Zigbee", "Voice ready", "Singapore compatible", "Easy setup"],
+    "category": "Control"
+  },
+  {
+    "id": "climate-sense",
+    "slug": "climate-sense",
+    "name": "Climate Sense",
+    "tagline": "Comfort that adapts.",
+    "description": "Smart thermostat and sensors for room-by-room comfort. Save energy while staying comfortable in Singapore's climate.",
+    "price": 199,
+    "currency": "SGD",
+    "image": "https://placehold.co/800x600/f5f5f7/1d1d1f?text=Climate+Sense",
+    "specs": ["Multi-room", "Energy reports", "App scheduling", "Humidity sensing"],
+    "category": "Climate"
+  }
+]
